@@ -1,5 +1,4 @@
-# Airbnb Booking System - Final Year Project
-
+# Airbnb Booking System
 ## Overview
 
 This is a distributed, event-driven **Airbnb-like booking platform** built with Spring Boot. It demonstrates real-world concepts like CQRS (Command Query Responsibility Segregation), the Saga pattern for distributed transactions, Redis-based caching, and Kafka change data capture (CDC).
@@ -490,3 +489,4 @@ kafka-console-consumer --topic airbnb.airbnbspringdemo.bookings \
 ---
 
 This project is for educational purposes.
+
